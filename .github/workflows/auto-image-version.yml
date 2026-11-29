@@ -25,4 +25,3 @@ jobs:
           push: true
           platforms: linux/amd64,linux/arm64,linux/arm/v7
           tags: "mhzawadi/invoiceplane:${{ github.event.client_payload.tag }}"
-          file: ./docker/Dockerfile
